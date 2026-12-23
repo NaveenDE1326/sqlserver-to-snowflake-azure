@@ -1,0 +1,1 @@
+# sqlserver-to-snowflake-azure
